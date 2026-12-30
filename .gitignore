@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.vercel/
+*.local
+.env
+.env.*
+*.log
+*.tsbuildinfo
+.DS_Store
+.vscode/
+.idea/
+*.zip
+*.cmd
+Gowtham-Preview.html
+pic.png
