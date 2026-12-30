@@ -1,5 +1,7 @@
 # Gowtham P — The Series
 
+[View the live portfolio](https://gowtham-the-series.vercel.app/) · [Download my résumé](https://gowtham-the-series.vercel.app/assets/Gowtham-P-Resume.pdf)
+
 My portfolio pairs a cinematic introduction with three interactive software project walkthroughs. Choose a profile for the full story, a recruiter view or a closer look at the technical work.
 
 ## Featured projects
@@ -27,7 +29,7 @@ Open the local URL printed by Vite. To check the production build, run `npm run 
 
 The site uses React, TypeScript, Vite, Tailwind CSS, Framer Motion and Lenis. Profile content, education, skills, projects and contact details are in `src/data/portfolio.ts`. The demos live in `src/components/ProjectDemo.tsx`. The optimized media and downloadable résumé are in `public/assets`.
 
-Import the repository root into Vercel with the Vite preset and the main branch for production. The build settings in vercel.json generate a static site in `dist`. No API keys are required.
+Vercel builds and publishes the site when changes land on `main`. The Vite build settings in `vercel.json` generate a static site in `dist`. No API keys are required.
 
 ## Credits
 
